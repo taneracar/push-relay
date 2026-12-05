@@ -1,0 +1,38 @@
+{
+  "name": "push-relay",
+  "version": "1.0.0",
+  "description": "Pub/Sub push endpoint that fans domain events out to Expo push notifications, with quiet hours, retries, receipts and token pruning",
+  "scripts": {
+    "dev": "node server/main.ts",
+    "start": "NODE_ENV=production node server/main.ts",
+    "build": "tsc -p tsconfig.json && vite build",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "smoke": "node scripts/smoke.ts"
+  },
+  "keywords": [],
+  "author": "Taner Acar",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/supertest": "^7.2.1",
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
